@@ -292,6 +292,7 @@
 /* Background Color: Transparent */
 .itemsContainer .card .cardBox,
 .listTextButton-autohide:focus,
+.layout-tv .actionSheetMenuItem,
 .actionSheetMenuItem:hover,
 .actionSheetMenuItem:focus,
 .button-link:focus,
