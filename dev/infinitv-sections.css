@@ -26,6 +26,11 @@
     .sectionTitle,
     .sectionTitleContainer-cards { border-radius: var(--rounding-system) !important; }
 
+    .searchSuggestions .sectionTitle {
+        border-bottom-left-radius: 0 !important;
+        border-bottom-right-radius: 0 !important;
+    }
+
     /* NextUp Title */
     .nextUpSection .sectionTitleContainer-cards,
     .nextUpSection .sectionTitle {

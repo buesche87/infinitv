@@ -95,7 +95,10 @@
 }
 
 /* Alphabet Picker Buttons - Legacy */
-.alphaPickerButton              { height: 1.6em; }
+.alphaPickerButton              {
+    height: 1.6em;
+    border-radius: 3px !important;
+}
 .alphaPickerButton:hover        {
     background: var(--accent60) !important;
     color: white !important;

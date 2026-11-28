@@ -24,7 +24,8 @@
 
     /* Borders */
     /* --buttonborder: solid 2px hsla(0, 0%, 100%, .2); */  /* thicker borders */
-    --buttonborder: solid 1px hsla(0, 0%, 80%, .2);
+    --border-color: hsla(0, 0%, 80%, .2);
+    --buttonborder: solid 1px var(--border-color);
 
     /* Blur */
     --blur: blur(5.2px) saturate(1.35);
@@ -173,6 +174,7 @@
 .paper-icon-button-light:active          { color: var(--accent100) !important; }
 
 /* Active: White */
+.paper-icon-button-light.alphaPickerButton:hover,
 .paper-icon-button-light.emby-scrollbuttons-button:active,
 .emby-tab-button-active                  { color: white !important; }
 
@@ -249,6 +251,7 @@
 .checkboxOutline:not(:disabled):hover,
 .emby-input:not(:disabled):hover,
 .emby-select-withcolor:not(:disabled):hover,
+.emby-select-withcolor:not(:disabled):focus,
 .emby-textarea:not(:disabled):hover,
 .listItem-largeImage:hover,
 .listItem-largeImage:focus,
@@ -307,6 +310,7 @@
 .emby-button,
 .emby-button.skip-button,
 .emby-tab-button:focus,
+.detailTrackSelect,
 .listItem,
 .listItemBodyText,
 .listItemIcon,

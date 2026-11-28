@@ -177,7 +177,10 @@
 
     /* Section Titles */
     .detailPagePrimaryContent .sectionTitle,
-    .detailPageSecondaryContainer .sectionTitle { border-radius: 0 !important; }
+    .detailPageSecondaryContainer .sectionTitle {
+        border-bottom-left-radius: 0 !important;
+        border-bottom-right-radius: 0 !important;
+    }
 
     /* Content */
     .detailPagePrimaryContainer   { margin-bottom: 1em; }
@@ -253,7 +256,8 @@
     }
 
     /* Page: Search */
-    #searchPage .verticalSection { margin: 1em 2vw; }
+    #searchPage .verticalSection { margin: 1em 2vw;}
+    #searchPage {margin-bottom: 2em !important;}
     #searchPage .searchFields {
         padding: 0 2em 1em 2em;
         margin: 0 2vw;
