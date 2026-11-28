@@ -509,7 +509,7 @@ div.MuiPaper-root .MuiButtonBase-root { border-radius: 0; }
 
 .emby-button.block,
 .button-submit,
-.raised { margin: 0.5em 0; transform: none !important; }
+.raised {margin: 1.5em 0 .5em 0;transform: none !important;}
 
 .button-submit { color: var(--textcolor); }
 

@@ -61,6 +61,12 @@
    List Item Border
 ──────────────────────────────────────────────────────────────────────────── */
 
+.subtitleList .listItem-border:hover,
+.subtitleList .listItem-border:hover .listItemIcon {
+    color: var(--accent100)
+}
+
+
 /* ─ Layout Desktop ──────────────────────────────────────────────────────── */
 .layout-desktop {
 

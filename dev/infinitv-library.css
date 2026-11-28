@@ -20,7 +20,7 @@
 
 /*  Layout TV ────────────────────────────────────────────────────────────── */
 .layout-tv {
-    .libraryPage                                    { padding: 0 1vw; padding-top: 5em !important; }
+    .libraryPage                                    {padding: 0 1vw;padding-top: 5em !important;}
     #studiosTab                                     { margin-left: -1vw; }
 
     .detailImageContainer .card                     { margin-left: 1vw; }
